@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Hoja de Vida Interactiva</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #F4F4F4;
+        }
+        /* Menú lateral */
+        .sidebar {
+            height: 100%;
+            width: 220px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #C9A7EB;
+            padding-top: 20px;
+            color: white;
+        }
+        .sidebar a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        .sidebar a:hover {
+            background-color: #B084CC;
+            border-radius: 8px;
+        }
+        /* Contenido */
+        .content {
+            margin-left: 240px;
+            padding: 20px;
+        }
+        h1, h2 {
+            color: #4B3F72;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+        th {
+            background-color: #C9A7EB;
+            color: white;
+        }
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            border: none;
+        }
+        img {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Menú lateral -->
+<div class="sidebar">
+    <h2 style="text-align:center;">Mi Panel</h2>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contacto">Contacto</a>
+</div>
+
+<!-- Contenido -->
+<div class="content">
+
+    <!-- INICIO -->
+    <section id="inicio" class="card">
+        <h1>¡Hola! Soy Gabriela</h1>
+        <p>Soy estudiante de secundaria y este es mi proyecto escolar donde muestro quién soy, lo que hago y lo que me apasiona.</p>
+        <img src="https://www.entreletras.eu/wp-content/uploads/2019/01/totoro.jpg" alt="Mi foto de perfil" width="300" height="300">
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="card">
+        <h2>Sobre mí</h2>
+        <p>Me considero una persona creativa, responsable y siempre dispuesta a aprender algo nuevo. Disfruto trabajar en equipo y dar lo mejor de mí en cada actividad.</p>
+        <table>
+            <tr><th>Dato</th><th>Información</th></tr>
+            <tr><td>Nombre</td><td>Gabriela Ordóñez Quinayas</td></tr>
+            <tr><td>Edad</td><td>16 años</td></tr>
+            <tr><td>Idiomas</td><td>Español, Inglés básico</td></tr>
+        </table>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="card">
+        <h2>Experiencia y formación</h2>
+        <table>
+            <tr><th>Año</th><th>Institución</th><th>Descripción</th></tr>
+            <tr><td>2019 - Actualidad</td><td>I.E.B.A</td><td>Estudiante de secundaria, con énfasis en agropecuaria.</td></tr>
+            <tr><td>2024 - Actualidad</td><td>Servicio al cliente</td><td>Atención al público, manejo de consultas y orientación al cliente.</td></tr>
+        </table>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="card">
+        <h2>Mis gustos</h2>
+        <p>Aqui esta un poco de lo que me gusta </p>
+        <iframe
+        src="https://www.youtube.com/embed/videoseries?list=PLpnHyE40jaSdV88NsmfwK-quQlYUUKGgD" 
+        title="YouTube playlist" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen></iframe>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="card">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Creatividad en la realización de proyectos.</li>
+            <li>Manejo básico de herramientas digitales como Canva y PowerPoint.</li>
+            <li>Organización y planificación de actividades escolares.</li>
+        </ul>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="card">
+        <h2>Contacto</h2>
+        <p>Si quieres saber más de mí o ver mis trabajos, puedes escribirme o seguirme en redes sociales:</p>
+        <ul>
+            <li>Email: <a href="mailto:gabrielaquinayas20@gmail.com">gabrielaquinayas20@gmail.com</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/gbb_208_?igsh=NzNjN2gyMDh1NDVi" target="_blank">@gbb_208_</a></li>
+        </ul>
+    </section>
+
+</div>
+
+</body>
+</html>
